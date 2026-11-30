@@ -1,48 +1,49 @@
 {
-  "latest_version": "1.9.28",
+  "latest_version": "1.9.29",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.28 — صفحة تقارير تعمل من أول لمسة + توليد بيانات لا ينكسر بالمفتاح الأجنبي: زر «عرض التقرير» يعمل من أول ضغطة دائماً حتى فور اختيار الفلاتر (كانت النقرة الأولى تُلتهم بصمت فلا يحدث شيء حتى تضغط ثانية)، والكومبو وبطاقة التاريخ لا يعلقان بعد الإغلاق السريع (كانت إعادة الفتح خلال لحظة من الإغلاق تولّد ورقة ميتة فوق الشاشة لا تستجيب ولا تُغلق — عولج جذرها في محرك حركة الإغلاق نفسه)، واختيار تاريخ من البطاقة يغلقها فوراً كما يُتوقع، وتوليد البيانات التجريبية على النسخة الشبكية لم يعد ينهار بخطأ قاعدة البيانات (المفتاح الأجنبي fk_financialtransactions_users) مهما كانت معرفات مستخدمي القاعدة. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي.",
+  "changelog": "v1.9.29 — إزالة حقول المطبوعات: صاحب المنظومة يقرر ما يظهر على فاتورته وإيصاله بنقرة — من مصمم المطبوعات (الإعدادات ← مصمم المطبوعات) اضغط على أي حقل بيانات في المعاينة أو من قسم «حقول البيانات — إظهار / إخفاء» ثم أدر مفتاح «إخفاء من المطبوعات». حقول A4: اسم العميل وطريقة الدفع واسم الكاشير والطلب ومربعات التوقيعات. حقول الإيصال الحراري: رقم الإيصال والتاريخ والعميل وهاتفه والكاشير والطلب والباركود وسطر الشكر. الحقل يختفي من الورق كلياً (طباعةً وPDF) ويظهر في المعاينة شبحاً قابلاً للاستعادة — والخيار مستقل لكل ورقة (A4/الحراري) وتصاميمك القديمة تُقرأ بلا انكسار. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي.",
   "launcher": {
     "version": "1.6.4",
-    "changelog": "v1.9.28 — صفحة تقارير تعمل من أول لمسة + توليد بيانات لا ينكسر بالمفتاح الأجنبي: زر «عرض التقرير» يعمل من أول ضغطة دائماً حتى فور اختيار الفلاتر (كانت النقرة الأولى تُلتهم بصمت فلا يحدث شيء حتى تضغط ثانية)، والكومبو وبطاقة التاريخ لا يعلقان بعد الإغلاق السريع (كانت إعادة الفتح خلال لحظة من الإغلاق تولّد ورقة ميتة فوق الشاشة لا تستجيب ولا تُغلق — عولج جذرها في محرك حركة الإغلاق نفسه)، واختيار تاريخ من البطاقة يغلقها فوراً كما يُتوقع، وتوليد البيانات التجريبية على النسخة الشبكية لم يعد ينهار بخطأ قاعدة البيانات (المفتاح الأجنبي fk_financialtransactions_users) مهما كانت معرفات مستخدمي القاعدة. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي.",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.28/SPOS-Solah-PC-Setup.exe",
-    "sha256": "e433195d0e6759629f213bc217f31322d11df41ab5bbd28a0e7874fb4519fee0",
+    "changelog": "v1.9.29 — إزالة حقول المطبوعات: صاحب المنظومة يقرر ما يظهر على فاتورته وإيصاله بنقرة — من مصمم المطبوعات (الإعدادات ← مصمم المطبوعات) اضغط على أي حقل بيانات في المعاينة أو من قسم «حقول البيانات — إظهار / إخفاء» ثم أدر مفتاح «إخفاء من المطبوعات». حقول A4: اسم العميل وطريقة الدفع واسم الكاشير والطلب ومربعات التوقيعات. حقول الإيصال الحراري: رقم الإيصال والتاريخ والعميل وهاتفه والكاشير والطلب والباركود وسطر الشكر. الحقل يختفي من الورق كلياً (طباعةً وPDF) ويظهر في المعاينة شبحاً قابلاً للاستعادة — والخيار مستقل لكل ورقة (A4/الحراري) وتصاميمك القديمة تُقرأ بلا انكسار. تحديث مباشر فوق أي إصدار سابق — بياناتك وقاعدتك كما هي.",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.29/SPOS-Solah-PC-Setup.exe",
+    "sha256": "e3dc5c03bc3140ff88a25dbfeb6d1dd3757b6447956a92fd8ee32bf60594d8b1",
     "size_mb": 1.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.28/SPOS-Solah-PC-Windows-x64-v1.9.28.zip",
-    "sha256": "768817ebdf056d6877e7fd0ee3a1c99bd1c2f21c1f586923755e4f088335121c",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.29/SPOS-Solah-PC-Windows-x64-v1.9.29.zip",
+    "sha256": "9852d7c275792e49a5978d72e5af4104a2a660a31500fb32dbb42d842819ab74",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.28"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.29"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.28/SPOS-Solah-PC-Windows-x64-v1.9.28.zip",
-    "sha256": "768817ebdf056d6877e7fd0ee3a1c99bd1c2f21c1f586923755e4f088335121c",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.29/SPOS-Solah-PC-Windows-x64-v1.9.29.zip",
+    "sha256": "9852d7c275792e49a5978d72e5af4104a2a660a31500fb32dbb42d842819ab74",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.28"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.29"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.28/SPOS-Solah-PC-Linux-x64-v1.9.28.zip",
-    "sha256": "bf63929d599e59dc807b58846934e61da0aa35277061ae467954123a075124f6",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.29/SPOS-Solah-PC-Linux-x64-v1.9.29.zip",
+    "sha256": "df3bf82def3060e681b1c23c2640e6225743049e1f39886bce888404e2b5dc33",
     "size_mb": 134.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.28"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.29"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.28/SPOS-Solah-PC-Linux-x64-v1.9.28.AppImage",
-    "sha256": "0fdfde1a0209a487bfc3522ad8258fce9777d020674f3d4e64579689e9e9e5ff",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.29/SPOS-Solah-PC-Linux-x64-v1.9.29.AppImage",
+    "sha256": "292c1fa40ccdc03c0c17c483aaccb6a86ae42e68288b43ba89ce273022e96424",
     "size_mb": 136.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.28"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.29"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.28/SPOS-Solah-PC-Linux-x64-v1.9.28.deb",
-    "sha256": "997fef0a8a7851d9f4e08956876725b3644549d05b6cae0116935a4473c24730",
-    "size_mb": 106.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.28"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.29/SPOS-Solah-PC-Linux-x64-v1.9.29.deb",
+    "sha256": "f2366c649e4f89e8fa18303cc595a97b1086f8a4b98ac6b28321d4dbf2f536d1",
+    "size_mb": 107.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.29"
   },
   "installer": {
     "version": "1.6.4",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.28/SPOS-Solah-PC-Setup.exe",
-    "sha256": "e433195d0e6759629f213bc217f31322d11df41ab5bbd28a0e7874fb4519fee0",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.29/SPOS-Solah-PC-Setup.exe",
+    "sha256": "e3dc5c03bc3140ff88a25dbfeb6d1dd3757b6447956a92fd8ee32bf60594d8b1",
     "size_mb": 1.5
-  }
+  },
+  "dependencies": {}
 }
