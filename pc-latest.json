@@ -1,48 +1,48 @@
 {
-  "latest_version": "1.9.30",
+  "latest_version": "1.9.31",
   "min_supported_version": "1.0.0",
-  "changelog": "PDF واتساب سليم على كل جهاز في التطبيقين + تبويب «الطباعة» الجديد في الإعدادات: الطابعات والورق والأختام والنسخ والملصقات والباركود في مكان واحد بعد أن كانت محشورة آخر تبويب الفاتورة — وعرض الورق يُحفظ لحظة اختياره والباركود له زر حفظ خاص، وإزالة زر حفظ إيصال PDF الزائد",
+  "changelog": "💰 الزبون يدفع مقدماً ويدفع أكثر من دينه — والباقي يبقى له رصيداً دائناً في حسابه يُستخدم تلقائياً في فواتيره الجاية ويُردّله نقداً وقت ما يطلب، 🛠️ وزر «تصحيح/إلغاء» يعكس أثر الدفعة الخاطئة كاملة بقيد مقابل موثّق بسبب إجباري واسم من صحّح — بلا تعديل عشوائي يفسد الدفاتر، 🎁 ومنتقي «تسجيل دفعة» يعرض كل العملاء، وحدّ الآجل للزبون يُحسب بعد خصم رصيده الدائن",
   "launcher": {
     "version": "1.6.4",
-    "changelog": "PDF واتساب سليم على كل جهاز في التطبيقين + تبويب «الطباعة» الجديد في الإعدادات: الطابعات والورق والأختام والنسخ والملصقات والباركود في مكان واحد بعد أن كانت محشورة آخر تبويب الفاتورة — وعرض الورق يُحفظ لحظة اختياره والباركود له زر حفظ خاص، وإزالة زر حفظ إيصال PDF الزائد",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.30/SPOS-Solah-PC-Setup.exe",
-    "sha256": "e3dc5c03bc3140ff88a25dbfeb6d1dd3757b6447956a92fd8ee32bf60594d8b1",
+    "changelog": "💰 الزبون يدفع مقدماً ويدفع أكثر من دينه — والباقي يبقى له رصيداً دائناً في حسابه يُستخدم تلقائياً في فواتيره الجاية ويُردّله نقداً وقت ما يطلب، 🛠️ وزر «تصحيح/إلغاء» يعكس أثر الدفعة الخاطئة كاملة بقيد مقابل موثّق بسبب إجباري واسم من صحّح — بلا تعديل عشوائي يفسد الدفاتر، 🎁 ومنتقي «تسجيل دفعة» يعرض كل العملاء، وحدّ الآجل للزبون يُحسب بعد خصم رصيده الدائن",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.31/SPOS-Solah-PC-Setup.exe",
+    "sha256": "f16987330c0b0103417fe3a2a1fd9c38ab413e99dfdd7de92c58d87ab0e8c8a2",
     "size_mb": 1.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.30/SPOS-Solah-PC-Windows-x64-v1.9.30.zip",
-    "sha256": "da7af5291a5bcb2199c48f394fd22983b90d37de115d72fa7dd8736374f8e9e8",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.31/SPOS-Solah-PC-Windows-x64-v1.9.31.zip",
+    "sha256": "a0d42b1aa38bebb52238f8f2a7c073556206c85566486af52ff41c96aae752f0",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.30"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.31"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.30/SPOS-Solah-PC-Windows-x64-v1.9.30.zip",
-    "sha256": "da7af5291a5bcb2199c48f394fd22983b90d37de115d72fa7dd8736374f8e9e8",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.31/SPOS-Solah-PC-Windows-x64-v1.9.31.zip",
+    "sha256": "a0d42b1aa38bebb52238f8f2a7c073556206c85566486af52ff41c96aae752f0",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.30"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.31"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.30/SPOS-Solah-PC-Linux-x64-v1.9.30.zip",
-    "sha256": "2754eba8d9e1da222ca00a754537efdfb49eba58755abc9158764d8a944708ce",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.31/SPOS-Solah-PC-Linux-x64-v1.9.31.zip",
+    "sha256": "f5dda12b0fbbf4c336a3b19ef11a01d3c0a9c2c889a574e2171f256b86030382",
     "size_mb": 134.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.30"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.31"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.30/SPOS-Solah-PC-Linux-x64-v1.9.30.AppImage",
-    "sha256": "950249639771e227e45784d52f444078778381901ca728f682b0e20fba443b9f",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.31/SPOS-Solah-PC-Linux-x64-v1.9.31.AppImage",
+    "sha256": "d9122e8d77237f709cb14c7944efeceaffaf9c3c5628aa57df49aace5bddb05e",
     "size_mb": 136.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.30"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.31"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.30/SPOS-Solah-PC-Linux-x64-v1.9.30.deb",
-    "sha256": "ac4163bc03b0f48aaf9e6f0676416ac65f2edd8dabf61a8c3255df8828efd961",
-    "size_mb": 107.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.30"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.31/SPOS-Solah-PC-Linux-x64-v1.9.31.deb",
+    "sha256": "af7a2a7102fcd3385bc4a5f8d21af8a314273936b9cf196f38c9080a3321e40e",
+    "size_mb": 106.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.31"
   },
   "installer": {
     "version": "1.6.4",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.30/SPOS-Solah-PC-Setup.exe",
-    "sha256": "e3dc5c03bc3140ff88a25dbfeb6d1dd3757b6447956a92fd8ee32bf60594d8b1",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.31/SPOS-Solah-PC-Setup.exe",
+    "sha256": "f16987330c0b0103417fe3a2a1fd9c38ab413e99dfdd7de92c58d87ab0e8c8a2",
     "size_mb": 1.5
   },
   "dependencies": {}
