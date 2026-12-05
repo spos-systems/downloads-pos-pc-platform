@@ -25,7 +25,7 @@ curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-pos-pc-platf
 https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/download/SPOS-Solah-PC-Setup.exe
 ```
 
-## تنزيل مباشر للحزم (v1.9.34)
+## تنزيل مباشر للحزم (v1.9.35)
 
 > **قاعدة النشر الدائمة (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة
 > واحدة — لا نسخ ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
@@ -33,11 +33,11 @@ https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/downlo
 
 | الجهاز | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.34.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Windows-Setup-x64-v1.9.34.exe) |
-| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.34.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Windows-x64-v1.9.34.zip) |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.34.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Linux-x64-v1.9.34.deb) |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.34.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Linux-x64-v1.9.34.AppImage) |
-| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.34.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Linux-x64-v1.9.34.zip) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.35.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Windows-Setup-x64-v1.9.35.exe) |
+| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.35.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Windows-x64-v1.9.35.zip) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.35.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Linux-x64-v1.9.35.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.35.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Linux-x64-v1.9.35.AppImage) |
+| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.35.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Linux-x64-v1.9.35.zip) |
 | البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان/منت/زورين)
@@ -58,25 +58,29 @@ sudo apt install ./SPOS-Solah-PC-Linux-x64.deb
 
 الدعم الفني: 0935535606 • واتساب: +218 93 553 5606 • spos.ly
 
-## 🔄 آخر تحديث — v1.9.34 (بطاقة الوحدات داخل حدود الشاشة + زر «تعرف على المنظومة» في الدخول)
+## 🔄 آخر تحديث — v1.9.35 (النوافذ لا تتقلص على شاشات الكمبيوتر + رابط التعريف الرسمي)
 
-**ببساطة:** أصلحنا نافذة إضافة وتعديل المنتج — بطاقة الوحدات الوسطى كانت
-تخرج من حدود الشاشات الصغيرة وتعطّل تمرير النافذة، الآن داخل حدودها في أي
-حجم، وسطر الإدخال أوضح. وأضفنا في شاشة الدخول زر «تعرف على المنظومة —
-الميزات والأسعار وطريقة العمل» يفتح صفحة التعريف الرسمية في متصفحكم.
+**ببساطة:** أصلحنا كل النوافذ في نسخة الكمبيوتر — كانت النافذة تتقلص على
+حسب المحتوى الذي بداخلها حتى تبدو شريطاً ضيقاً وسط شاشة عريضة (نافذة
+تعديل المنتج كانت 405 بكسل وسط شاشة 1900!). الآن لكل نافذة حد أدنى مريح
+للعرض لا تنزل تحته، ونافذة المنتج صارت أوسع بعمودين مريحين. وزر «تعرف
+على المنظومة» في شاشة الدخول يفتح الموقع الرسمي لنسخة الكمبيوتر
+pos-pc.spos.ly في متصفحكم.
 
-- 🧱 **بطاقة الوحدات الوسطية داخل الحدود**: السطر كان شبكة أعمدة ثابتة
-  (390px) تخرج من الشاشات الضيقة وتقفل تمرير النافذة — الآن سطران يلتفان
-  تلقائياً: الوحدة وحدها بعرض كامل ثم الكمية والسعر والحذف متساوية
-- 🔍 **زر «تعرف على المنظومة»** في شاشة الدخول يفتح
-  `salesystem-cloud-server.spos.ly/about` في متصفح النظام الافتراضي
-- 📐 نفس إصلاحات موجة السحابية v1.17.124 والمحمولة v1.120
+- 📐 **حد أدنى لعرض كل النوافذ** (اقتراح المالك نفسه): النافذة تملأ سقف
+  عرضها دوماً ولها أرضية 560 بكسل لا تنزل تحتها أي نافذة في أي صفحة
+- 🪟 **نافذة المنتج أوسع**: سقفها صار 672 بكسل — الحقول بعمودين مريحين
+  بدل عمود واحد مضغوط، والعرض ثابت لا يتقلص مع تبديل التبويبات
+- 🔍 **زر «تعرف على المنظومة»** في شاشة الدخول يفتح الموقع الرسمي لنسخة
+  الكمبيوتر `pos-pc.spos.ly` في متصفح النظام الافتراضي
 - 🧹 **قواعد النشر الدائمة** (قرار المالك): لا أندرويد في المستودعات
-  العامة (متجر جوجل حصراً)، ولا تكرار للأصول بأسماء ثابتة، ووصف ودود
-  غير تقني يتصدر كل تحديث — هذا المستودع طُهر من 149 أصلاً مكرراً
+  العامة (متجر جوجل حصراً)، لا تكرار للأصول، وصف ودود يتصدر كل تحديث،
+  ولا سورس كود مع الريليزات أبداً (ريليزات للحزم الجاهزة حصراً)
 - 📦 الموجة الكاملة: المُطلِق الخفيف + مثبّت NSIS الكامل + حزمتا
-  ويندوز ولينكس (AppImage/deb/zip) + المصدر، وpc-latest.json يشير
-  إلى v1.9.34: https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.34
+  ويندوز ولينكس (AppImage/deb/zip)، وpc-latest.json يشير إلى v1.9.35:
+  https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.35
+- ☁️ السحابية (نفس إصلاح النوافذ في v1.17.125): حمّل
+  `SPOS-Solah-Cloud-Setup.exe` من https://github.com/spos-systems/downloads
 - ☁️ السحابية (نفس الإصلاحات): حمّل `SPOS-Solah-Cloud-Setup.exe` من
   https://github.com/spos-systems/downloads — المُطلِق الخفيف الدائم
   ينزّل أحدث إصدار بنفسه
