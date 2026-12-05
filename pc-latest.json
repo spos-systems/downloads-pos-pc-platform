@@ -1,48 +1,48 @@
 {
-  "latest_version": "1.9.32",
+  "latest_version": "1.9.33",
   "min_supported_version": "1.0.0",
-  "changelog": "إصلاح الرصيد الدائن المتجمد عند الدفع بحقل «المبلغ المدفوع» فارغاً — صار «رصيده أولاً والنقدي يسدّ الباقي»: المدفوع الافتراضي عند الحقل الفارغ صار المتبقي بعد الرصيد فيُستهلك فعلاً بعد كل فاتورة. من كتب مبلغاً صريحاً فله ما كتب حرفياً، ومن أطفأ زر «سيُستخدم من رصيده الدائن» عاد السلوك القديم. نفس إصلاح السحابية v1.17.121 والمحمولة v1.118 — الموجة الكاملة بمثبتي ويندوز ولينكس.",
+  "changelog": "v1.9.33 — نظام الوحدات المتعددة الكامل: قطعة وكيس وكرتونة + إصلاح كارثة الشراء\n\nطلب المالك: «الوحدات لا تقتصر على اثنين — قطعة وكيس وكرتونة ولكل منها حجم مختلف» و«لا تنس الشراء — يمكن شراء كرتونة مغلقة وبيعها بالقطع» — نُفذ كاملاً بلا تربيك للمدخل ولا المستخدم:\n\n• سلسلة وحدات أي عدد لكل صنف: القطعة أساساً والوحدات الوسيطة (كيس يحتوي 12 قطعة…) في عمود مترحّل آمناً والكرتونة قمة — المنتجات القائمة تعمل كما كانت بالضبط\n• إصلاح كارثة الشراء: الشراء كان يضيف كرتونات كاملة عند شراء قطع (24 قطعة = 24 كرتونة!) — الآن منتقي وحدة لكل سطر والكرتونة المغلقة افتراضياً والمخزون يُوزن بمعامل الوحدة\n• دورة حياة كاملة: البيع بأي وحدة، والمرتجع (بيع وشراء) وتحويل عرض السعر وتعديل الفاتورة بمعامل وحدة السطر، وكل وحدة ميزان مستقل في المتبقي\n• الأسعار مشتقة تلقائياً (سعر القطعة × عدد قطع الوحدة) وبمستويات الجملة من أسعار المستوى نفسه، وسعر صريح اختياري لكل وحدة\n• نقطة البيع تعرض السلسلة كلها بحجم كل وحدة بالقطع وسعرها ومتاحها، وتسوية المخزون تسمّي وحدة الكمية\n\nنفس موجة السحابية v1.17.122 والمحمولة v1.119 — اختبار محرك 9 سيناريوهات كلها ناجحة على المنصات الثلاث",
   "launcher": {
     "version": "1.6.4",
-    "changelog": "إصلاح الرصيد الدائن المتجمد عند الدفع بحقل «المبلغ المدفوع» فارغاً — صار «رصيده أولاً والنقدي يسدّ الباقي»: المدفوع الافتراضي عند الحقل الفارغ صار المتبقي بعد الرصيد فيُستهلك فعلاً بعد كل فاتورة. من كتب مبلغاً صريحاً فله ما كتب حرفياً، ومن أطفأ زر «سيُستخدم من رصيده الدائن» عاد السلوك القديم. نفس إصلاح السحابية v1.17.121 والمحمولة v1.118 — الموجة الكاملة بمثبتي ويندوز ولينكس.",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.32/SPOS-Solah-PC-Setup.exe",
-    "sha256": "6681bafe854e2f1a9c61e3e234244b4be5c59658fc9a27b5cd2e6310b1a781b0",
+    "changelog": "v1.9.33 — نظام الوحدات المتعددة الكامل: قطعة وكيس وكرتونة + إصلاح كارثة الشراء\n\nطلب المالك: «الوحدات لا تقتصر على اثنين — قطعة وكيس وكرتونة ولكل منها حجم مختلف» و«لا تنس الشراء — يمكن شراء كرتونة مغلقة وبيعها بالقطع» — نُفذ كاملاً بلا تربيك للمدخل ولا المستخدم:\n\n• سلسلة وحدات أي عدد لكل صنف: القطعة أساساً والوحدات الوسيطة (كيس يحتوي 12 قطعة…) في عمود مترحّل آمناً والكرتونة قمة — المنتجات القائمة تعمل كما كانت بالضبط\n• إصلاح كارثة الشراء: الشراء كان يضيف كرتونات كاملة عند شراء قطع (24 قطعة = 24 كرتونة!) — الآن منتقي وحدة لكل سطر والكرتونة المغلقة افتراضياً والمخزون يُوزن بمعامل الوحدة\n• دورة حياة كاملة: البيع بأي وحدة، والمرتجع (بيع وشراء) وتحويل عرض السعر وتعديل الفاتورة بمعامل وحدة السطر، وكل وحدة ميزان مستقل في المتبقي\n• الأسعار مشتقة تلقائياً (سعر القطعة × عدد قطع الوحدة) وبمستويات الجملة من أسعار المستوى نفسه، وسعر صريح اختياري لكل وحدة\n• نقطة البيع تعرض السلسلة كلها بحجم كل وحدة بالقطع وسعرها ومتاحها، وتسوية المخزون تسمّي وحدة الكمية\n\nنفس موجة السحابية v1.17.122 والمحمولة v1.119 — اختبار محرك 9 سيناريوهات كلها ناجحة على المنصات الثلاث",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.33/SPOS-Solah-PC-Setup.exe",
+    "sha256": "ce9c949ac4e8427996292995c6e1df3c0e03e89773b7930b5df44faeb8c950e2",
     "size_mb": 1.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.32/SPOS-Solah-PC-Windows-x64-v1.9.32.zip",
-    "sha256": "5251a4c8852e716fc1d41206d09b1e7e45c376b7d3aca93b9ecf76752293d215",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.33/SPOS-Solah-PC-Windows-x64-v1.9.33.zip",
+    "sha256": "0746b1ec24242b72d704032f943053ad09c170453ea6e35bd941f2a45f7f02d1",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.32"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.33"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.32/SPOS-Solah-PC-Windows-x64-v1.9.32.zip",
-    "sha256": "5251a4c8852e716fc1d41206d09b1e7e45c376b7d3aca93b9ecf76752293d215",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.33/SPOS-Solah-PC-Windows-x64-v1.9.33.zip",
+    "sha256": "0746b1ec24242b72d704032f943053ad09c170453ea6e35bd941f2a45f7f02d1",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.32"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.33"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.32/SPOS-Solah-PC-Linux-x64-v1.9.32.zip",
-    "sha256": "98469a623476a42e15b8e49aa90264307603be1224e9d94a1a126eeb91022752",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.33/SPOS-Solah-PC-Linux-x64-v1.9.33.zip",
+    "sha256": "71ab96e9558d694d56e0d76ebdc49e482b2ae8d82bcc88025c6c8133d7f96e10",
     "size_mb": 134.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.32"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.33"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.32/SPOS-Solah-PC-Linux-x64-v1.9.32.AppImage",
-    "sha256": "1803afc367575d8eddafca80992a693d55288fb3c6646e82581c5e4fdce1c691",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.33/SPOS-Solah-PC-Linux-x64-v1.9.33.AppImage",
+    "sha256": "8690b57f743f5963b2ac74974cd2468062cb1fb208f4ab9fc63feb0e4664c0ce",
     "size_mb": 136.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.32"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.33"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.32/SPOS-Solah-PC-Linux-x64-v1.9.32.deb",
-    "sha256": "f24eb58a011e61a6f6acaa6f6efbcb938ca0d49d0a43cd17f41a412d0da7130f",
-    "size_mb": 106.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.32"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.33/SPOS-Solah-PC-Linux-x64-v1.9.33.deb",
+    "sha256": "42dafda8882eea83e7a4fa9cc4e2b54b610fd47d2bd1edc3b9efe2b5342e1b30",
+    "size_mb": 107.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.33"
   },
   "installer": {
     "version": "1.6.4",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.32/SPOS-Solah-PC-Setup.exe",
-    "sha256": "6681bafe854e2f1a9c61e3e234244b4be5c59658fc9a27b5cd2e6310b1a781b0",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.33/SPOS-Solah-PC-Setup.exe",
+    "sha256": "ce9c949ac4e8427996292995c6e1df3c0e03e89773b7930b5df44faeb8c950e2",
     "size_mb": 1.5
   },
   "dependencies": {}
