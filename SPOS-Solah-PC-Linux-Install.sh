@@ -36,7 +36,23 @@ MANIFEST_URLS=(
   "https://raw.githubusercontent.com/spos-systems/downloads-pos-pc-platform/main/pc-latest.json"
   "https://cdn.jsdelivr.net/gh/spos-systems/downloads-pos-pc-platform@main/pc-latest.json"
 )
-FALLBACK_DEB_URL="https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/download/SPOS-Solah-PC-Linux-x64.deb"
+# (T410) الرابط الدائم الثابت حُذف من كل الريليزات (قاعدة النشر الجديدة:
+# لا تكرار للأصول — الاسم المرقّم حصراً). الملاذ الأخير صار يحل أحدث حزمة
+# .deb مرقّمة من ريليز latest عبر الـAPI بدل الاسم الثابت الميت.
+fallback_deb_url() {
+  local latest_api="https://api.github.com/repos/spos-systems/downloads-pos-pc-platform/releases/latest"
+  local json
+  json=$(download_to_stdout "$latest_api" 2>/dev/null) || return 1
+  printf '%s' "$json" | grep -o '"browser_download_url": *"[^"]*SPOS-Solah-PC-Linux-x64-v[0-9.]*\.deb"' \
+    | head -1 | sed 's/.*"\(https[^"]*\)"/\1/'
+}
+download_to_stdout() { # <url>
+  if command -v wget >/dev/null 2>&1; then
+    wget -qO- "$1"
+  else
+    curl -fsSL "$1"
+  fi
+}
 PKG_NAME="spos-solah-pc"
 
 say()  { printf '\033[1;34m%s\033[0m\n' "$*"; }
@@ -122,10 +138,10 @@ case "$DEB_URL" in
 esac
 if [ -z "$DEB_SHA" ] || ! printf '%s' "$DEB_SHA" | grep -Eq '^[0-9a-fA-F]{64}$'; then DEB_SHA=""; fi
 if [ -z "$DEB_URL" ]; then
-  DEB_URL="$FALLBACK_DEB_URL"
-  warn "تعذر قراءة مظهر التحديث — سنستخدم الرابط الدائم لأحدث إصدار (بلا تحقق بصمة)"
+  DEB_URL="$(fallback_deb_url || true)"
+  warn "تعذر قراءة مظهر التحديث — سنحل أحدث حزمة مرقّمة من ريليز latest (بلا تحقق بصمة)"
 fi
-say "أحدث إصدار: ${VERSION:-غير معروف — الرابط الدائم}"
+say "أحدث إصدار: ${VERSION:-غير معروف — حُلّ من ريليز latest}"
 say "الحزمة: $DEB_URL"
 
 # ---------- 2) التنزيل ----------

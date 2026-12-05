@@ -25,16 +25,20 @@ curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-pos-pc-platf
 https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/download/SPOS-Solah-PC-Setup.exe
 ```
 
-## تنزيل مباشر للحزم
-| الجهاز | الرابط الثابت (أحدث دائماً) |
-| --- | --- |
-| ويندوز — حزمة كاملة | `releases/latest/download/SPOS-Solah-PC-Windows-x64.zip` |
-| ويندوز — مثبّت كامل تقليدي | `releases/latest/download/SPOS-Solah-PC-Windows-Setup-x64.exe` |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | `releases/latest/download/SPOS-Solah-PC-Linux-x64.deb` |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | `releases/latest/download/SPOS-Solah-PC-Linux-x64.AppImage` |
-| لينكس — حزمة كاملة (zip) | `releases/latest/download/SPOS-Solah-PC-Linux-x64.zip` |
+## تنزيل مباشر للحزم (v1.9.34)
 
-(أضف `https://github.com/spos-systems/downloads-pos-pc-platform/` قبل كل مسار)
+> **قاعدة النشر الدائمة (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة
+> واحدة — لا نسخ ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
+> الاستثناء الوحيد: المُطلِق الخفيف أعلاه (يخاطبه الرابط الدائم دائماً).
+
+| الجهاز | الملف |
+| --- | --- |
+| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.34.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Windows-Setup-x64-v1.9.34.exe) |
+| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.34.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Windows-x64-v1.9.34.zip) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.34.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Linux-x64-v1.9.34.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.34.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Linux-x64-v1.9.34.AppImage) |
+| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.34.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SPOS-Solah-PC-Linux-x64-v1.9.34.zip) |
+| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.34/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان/منت/زورين)
 نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
@@ -54,17 +58,28 @@ sudo apt install ./SPOS-Solah-PC-Linux-x64.deb
 
 الدعم الفني: 0935535606 • واتساب: +218 93 553 5606 • spos.ly
 
-## 🔄 آخر تحديث — v1.9.33 (نظام الوحدات المتعددة الكامل — قطعة وكيس وكرتونة)
+## 🔄 آخر تحديث — v1.9.34 (بطاقة الوحدات داخل حدود الشاشة + زر «تعرف على المنظومة» في الدخول)
 
-**طلب المالك**: «الوحدات لا تقتصر على اثنين — قطعة وكيس وكرتونة ولكل منها حجم مختلف» و«لا تنس الشراء — يمكن شراء كرتونة مغلقة وبيعها بالقطع» — نُفذ كاملاً على المنصات الثلاث بلا تربيك للمدخل ولا المستخدم:
+**ببساطة:** أصلحنا نافذة إضافة وتعديل المنتج — بطاقة الوحدات الوسطى كانت
+تخرج من حدود الشاشات الصغيرة وتعطّل تمرير النافذة، الآن داخل حدودها في أي
+حجم، وسطر الإدخال أوضح. وأضفنا في شاشة الدخول زر «تعرف على المنظومة —
+الميزات والأسعار وطريقة العمل» يفتح صفحة التعريف الرسمية في متصفحكم.
 
-- 🧱 **سلسلة وحدات أي عدد لكل صنف**: القطعة أساس والوحدات الوسيطة (كيس يحتوي 12 قطعة…) والكرتونة قمة — عمود واحد مترحّل آمناً فلا شيء يتكسر والمنتجات القائمة تعمل كما كانت.
-- 🛒 **إصلاح كارثة الشراء**: الشراء كان يضيف كرتونات كاملة عند شراء قطع (24 قطعة = 24 كرتونة!) — الآن منتقي وحدة لكل سطر (الكرتونة المغلقة افتراضياً) والمخزون يُوزن بمعامل الوحدة.
-- 🔄 **دورة حياة كاملة**: البيع بأي وحدة والمرتجع (بيع وشراء) وتحويل عرض السعر وتعديل الفاتورة بمعامل وحدة السطر — شراء الكرتونة وبيعها قطعاً وأكياساً يعمل حرفياً.
-- 💰 **الأسعار بلا تعقيد**: سعر الكيس مشتق تلقائياً (سعر القطعة × 12) وبمستوى «جملة الجملة» من أسعار المستوى نفسه، وسعر صريح اختياري لكل وحدة.
-- 📦 **الموجة الكاملة نُشرت**: كل الروابط الدائمة أعلاه وpc-latest.json تشير الآن إلى v1.9.33 — المثبّت الجميل SPOS-Solah-PC-Setup.exe ومثبّت NSIS الكامل وحزمتا ويندوز ولينكس (AppImage/deb/zip) كلها مرفوعة في https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.33 — وسجل التغيير الكامل: https://github.com/spos-systems/pos-pc-platform/releases/tag/v1.9.33
-- 📲 المحمولة (v1.119 — نفس نظام الوحدات): https://github.com/spos-systems/pos-mobile-platform/releases/latest/download/SPOS-v1.119-release.apk
-- ☁️ السحابية (v1.17.122 — نفس نظام الوحدات، موجة كاملة ويندوز/لينكس/أندرويد): https://github.com/spos-systems/downloads/releases/latest/download/SPOS-Solah-Cloud-Setup.exe
+- 🧱 **بطاقة الوحدات الوسطية داخل الحدود**: السطر كان شبكة أعمدة ثابتة
+  (390px) تخرج من الشاشات الضيقة وتقفل تمرير النافذة — الآن سطران يلتفان
+  تلقائياً: الوحدة وحدها بعرض كامل ثم الكمية والسعر والحذف متساوية
+- 🔍 **زر «تعرف على المنظومة»** في شاشة الدخول يفتح
+  `salesystem-cloud-server.spos.ly/about` في متصفح النظام الافتراضي
+- 📐 نفس إصلاحات موجة السحابية v1.17.124 والمحمولة v1.120
+- 🧹 **قواعد النشر الدائمة** (قرار المالك): لا أندرويد في المستودعات
+  العامة (متجر جوجل حصراً)، ولا تكرار للأصول بأسماء ثابتة، ووصف ودود
+  غير تقني يتصدر كل تحديث — هذا المستودع طُهر من 149 أصلاً مكرراً
+- 📦 الموجة الكاملة: المُطلِق الخفيف + مثبّت NSIS الكامل + حزمتا
+  ويندوز ولينكس (AppImage/deb/zip) + المصدر، وpc-latest.json يشير
+  إلى v1.9.34: https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.34
+- ☁️ السحابية (نفس الإصلاحات): حمّل `SPOS-Solah-Cloud-Setup.exe` من
+  https://github.com/spos-systems/downloads — المُطلِق الخفيف الدائم
+  ينزّل أحدث إصدار بنفسه
 
 ## سجل التحديثات — v1.9.32 (إصلاح الرصيد الدائن المتجمد — الموجة الكاملة)
 
