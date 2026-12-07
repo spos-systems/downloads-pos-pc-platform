@@ -1,48 +1,48 @@
 {
-  "latest_version": "1.9.35",
+  "latest_version": "1.9.36",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.35 — النوافذ لا تتقلص على شاشات الكمبيوتر + رابط التعريف الرسمي لنسخة الكمبيوتر.\n\nكانت النوافذ تتقلص على حسب المحتوى داخلها حتى تبدو شريطاً ضيقاً وسط شاشة عريضة (نافذة تعديل المنتج كانت 405 بكسل وسط شاشة 1900!) — الآن لكل نافذة حد أدنى مريح للعرض لا تنزل تحته، ونافذة المنتج صارت أوسع بعمودين مريحين. وزر «تعرف على المنظومة» في شاشة الدخول يفتح موقع نسخة الكمبيوتر الرسمي pos-pc.spos.ly في المتصفح. نفس إصلاح موجة السحابية v1.17.125.",
+  "changelog": "v1.9.36 — إجمالي دين العميل في نافذة نجاح البيع الآجل.\n\nحين تُتمّون بيعاً آجلاً لعميل معين، نافذة النجاح صارت تُظهر مع الفاتورة مباشرة إجمالي دين العميل بخط بارز بنفس معادلة إدارة الديون، ودينه قبل هذه الفاتورة، وعدد فواتيره غير المسددة مع أقدمها وتاريخها وعمرها بالأيام، وتنبيهاً صريحاً إن تجاوزت أقدمها مهلة السماح — والدفع الجزئي استفاد أيضاً: سطر إجمالي الدين يظهر تحته. نفس موجة السحابية v1.17.126.",
   "launcher": {
     "version": "1.6.4",
-    "changelog": "v1.9.35 — النوافذ لا تتقلص على شاشات الكمبيوتر + رابط التعريف الرسمي لنسخة الكمبيوتر.\n\nكانت النوافذ تتقلص على حسب المحتوى داخلها حتى تبدو شريطاً ضيقاً وسط شاشة عريضة (نافذة تعديل المنتج كانت 405 بكسل وسط شاشة 1900!) — الآن لكل نافذة حد أدنى مريح للعرض لا تنزل تحته، ونافذة المنتج صارت أوسع بعمودين مريحين. وزر «تعرف على المنظومة» في شاشة الدخول يفتح موقع نسخة الكمبيوتر الرسمي pos-pc.spos.ly في المتصفح. نفس إصلاح موجة السحابية v1.17.125.",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Setup.exe",
-    "sha256": "ce9c949ac4e8427996292995c6e1df3c0e03e89773b7930b5df44faeb8c950e2",
+    "changelog": "v1.9.36 — إجمالي دين العميل في نافذة نجاح البيع الآجل.\n\nحين تُتمّون بيعاً آجلاً لعميل معين، نافذة النجاح صارت تُظهر مع الفاتورة مباشرة إجمالي دين العميل بخط بارز بنفس معادلة إدارة الديون، ودينه قبل هذه الفاتورة، وعدد فواتيره غير المسددة مع أقدمها وتاريخها وعمرها بالأيام، وتنبيهاً صريحاً إن تجاوزت أقدمها مهلة السماح — والدفع الجزئي استفاد أيضاً: سطر إجمالي الدين يظهر تحته. نفس موجة السحابية v1.17.126.",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Setup.exe",
+    "sha256": "300adb8798b7bd2ef4b2abfea6bf81866a7bbcb03739b8a693098017066ad32a",
     "size_mb": 1.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Windows-x64-v1.9.35.zip",
-    "sha256": "dc973ca8c0c8d5f042df165136d553d804b7c10d8d428238cf250bb2b772f4ce",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Windows-x64-v1.9.36.zip",
+    "sha256": "790208ab3a94767704b838c264060f28258d3d6afba2c0ae87f0ba0203251343",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.35"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.36"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Windows-x64-v1.9.35.zip",
-    "sha256": "dc973ca8c0c8d5f042df165136d553d804b7c10d8d428238cf250bb2b772f4ce",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Windows-x64-v1.9.36.zip",
+    "sha256": "790208ab3a94767704b838c264060f28258d3d6afba2c0ae87f0ba0203251343",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.35"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.36"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Linux-x64-v1.9.35.zip",
-    "sha256": "823a45af4810895ea3940c216c7786e273e57e8d46e51282476dc1dd51555f9a",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Linux-x64-v1.9.36.zip",
+    "sha256": "b29d27c2badf6ad3c3918aea7a69aef794ef4ad24365613e8eda92e0d1cceb4a",
     "size_mb": 134.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.35"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.36"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Linux-x64-v1.9.35.AppImage",
-    "sha256": "1bd6173090acc822081214ba36829a3e18bc87f38d1a1a734e28c347e04d8ca2",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Linux-x64-v1.9.36.AppImage",
+    "sha256": "e7d37668725fe1da0d9ba7be5dcda56d75190b4e5b0ff6c1a2cc6a8c17ac6898",
     "size_mb": 136.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.35"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.36"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Linux-x64-v1.9.35.deb",
-    "sha256": "e0ed37dd6a3444ab21297308b39383835b6f06800589f66f555225fb6f489c15",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Linux-x64-v1.9.36.deb",
+    "sha256": "000f92e3f76a5dc8c15ea8ba8ed898adb995c252300a7ae6cfe41004e6caf320",
     "size_mb": 107.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.35"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.36"
   },
   "installer": {
     "version": "1.6.4",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.35/SPOS-Solah-PC-Setup.exe",
-    "sha256": "ce9c949ac4e8427996292995c6e1df3c0e03e89773b7930b5df44faeb8c950e2",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Setup.exe",
+    "sha256": "300adb8798b7bd2ef4b2abfea6bf81866a7bbcb03739b8a693098017066ad32a",
     "size_mb": 1.5
   }
 }
