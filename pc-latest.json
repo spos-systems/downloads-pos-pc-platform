@@ -1,48 +1,48 @@
 {
-  "latest_version": "1.9.38",
+  "latest_version": "1.9.39",
   "min_supported_version": "1.0.0",
-  "changelog": "الحوالات في البيع والشراء والديون والسندات + إغلاق الحساب اليومي بجميع طرق الدفع (نافذة الإغلاق تعرض النقدي والبطاقة والحوالة وإجمالي اليومية) — لا شيء يتكسر: التحديث فوق أي إصدار بلا فقدان بيانات.",
+  "changelog": "## ما الجديد لكم ببساطة\n\nأصلحنا مشكلة كان بعض الأجهزة تختلط فيها النسخة العادية بالنسخة الشبكية: الجهاز الشبكي كان قد يقبل ترخيصاً صادراً للنسخة العادية فيظهر في لوحة الإدارة منتجاً غير النسخة التي تعمل فعلاً، ويفشل تفعيل الفني بالرمز. الآن كل نسخة تقبل ترخيصها هي فقط — وإن وجدت ترخيص النسخة الأخرى تطلبه لنفسها تلقائياً من الخادم وتعمل بالصحيح. لا شيء يتغير في بياناتكم نهائياً — التحديث فوق أي إصدار مباشرة.",
   "launcher": {
     "version": "1.6.4",
-    "changelog": "الحوالات في البيع والشراء والديون والسندات + إغلاق الحساب اليومي بجميع طرق الدفع (نافذة الإغلاق تعرض النقدي والبطاقة والحوالة وإجمالي اليومية) — لا شيء يتكسر: التحديث فوق أي إصدار بلا فقدان بيانات.",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.38/SPOS-Solah-PC-Setup.exe",
-    "sha256": "300adb8798b7bd2ef4b2abfea6bf81866a7bbcb03739b8a693098017066ad32a",
+    "changelog": "## ما الجديد لكم ببساطة\n\nأصلحنا مشكلة كان بعض الأجهزة تختلط فيها النسخة العادية بالنسخة الشبكية: الجهاز الشبكي كان قد يقبل ترخيصاً صادراً للنسخة العادية فيظهر في لوحة الإدارة منتجاً غير النسخة التي تعمل فعلاً، ويفشل تفعيل الفني بالرمز. الآن كل نسخة تقبل ترخيصها هي فقط — وإن وجدت ترخيص النسخة الأخرى تطلبه لنفسها تلقائياً من الخادم وتعمل بالصحيح. لا شيء يتغير في بياناتكم نهائياً — التحديث فوق أي إصدار مباشرة.",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.39/SPOS-Solah-PC-Setup.exe",
+    "sha256": "ff20a88d81a68ce443980ce8f297e93ea3627e27109679b1c0db0003d713873c",
     "size_mb": 1.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.38/SPOS-Solah-PC-Windows-x64-v1.9.38.zip",
-    "sha256": "c10173866a6793902c8559fdb5dfa945e8c5d0699ac06ebd4813f6828fd6471c",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.39/SPOS-Solah-PC-Windows-x64-v1.9.39.zip",
+    "sha256": "93280bf814b12770cf51e295e9fedd4821463d9f0f73119a22f200be24ef8dc4",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.38"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.39"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.38/SPOS-Solah-PC-Windows-x64-v1.9.38.zip",
-    "sha256": "c10173866a6793902c8559fdb5dfa945e8c5d0699ac06ebd4813f6828fd6471c",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.39/SPOS-Solah-PC-Windows-x64-v1.9.39.zip",
+    "sha256": "93280bf814b12770cf51e295e9fedd4821463d9f0f73119a22f200be24ef8dc4",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.38"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.39"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.38/SPOS-Solah-PC-Linux-x64-v1.9.38.zip",
-    "sha256": "7feedb60764991096c405477d5fe815975468e2d5e4979e0a659a92d6314b88b",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.39/SPOS-Solah-PC-Linux-x64-v1.9.39.zip",
+    "sha256": "6f3a8d81d29327b89844b6194c8cd39a15b4429471bde685d2dc1fa65eb6bd38",
     "size_mb": 134.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.38"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.39"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.38/SPOS-Solah-PC-Linux-x64-v1.9.38.AppImage",
-    "sha256": "8958654c253e1c4e9d50075f5d722203e0e9a365a13c939095be9b5d47db35dd",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.39/SPOS-Solah-PC-Linux-x64-v1.9.39.AppImage",
+    "sha256": "78e952bf0cd160573ace704bb40752682932f899102c21af7089ad28389d2b85",
     "size_mb": 136.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.38"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.39"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.38/SPOS-Solah-PC-Linux-x64-v1.9.38.deb",
-    "sha256": "ad667b955640845ec65a43378e8696a00d12e160305e0ae7fbdba5a524ebc7a7",
-    "size_mb": 107.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.38"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.39/SPOS-Solah-PC-Linux-x64-v1.9.39.deb",
+    "sha256": "20d91fa770feed1c4f71f2b6429f3253ac3d19e5c9dc508a34e68c1fd033c01d",
+    "size_mb": 106.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.39"
   },
   "installer": {
     "version": "1.6.4",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.38/SPOS-Solah-PC-Setup.exe",
-    "sha256": "300adb8798b7bd2ef4b2abfea6bf81866a7bbcb03739b8a693098017066ad32a",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.39/SPOS-Solah-PC-Setup.exe",
+    "sha256": "ff20a88d81a68ce443980ce8f297e93ea3627e27109679b1c0db0003d713873c",
     "size_mb": 1.5
   },
   "dependencies": {}
