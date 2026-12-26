@@ -1,7 +1,19 @@
 # SPOS PC Downloads
 حزم تحديث منظومة صولة للكمبيوتر — SPOS Solah PC application packages.
 
-## ما الجديد في آخر إصدار (v1.9.36) — إجمالي دين العميل في نافذة نجاح البيع الآجل
+## ما الجديد في آخر إصدار (v1.9.40) — ملصقات الباركود بمقاسين
+
+**ببساطة:** ملصقات الباركود صارت بمقاسين — بجانب مقاس 50×30مم
+المعروف صار لديكم مقاس **38×25مم**: الأكثر تداولاً في السوق الليبي
+للتسعير السريع (مدمج يناسب أغلب علب المواد الغذائية والأدوية
+والمخازن، مقابل 50×30مم الأكبر مساحةً للاسم والسعر):
+
+- 🏷️ **منتقي «مقاس الملصق»** في نافذة طباعة الباركود: 50×30مم أو
+  38×25مم — والاختيار يُحفظ تلقائياً على جهازك فلا تعيده كل مرة.
+- 🖨️ **كل شيء يتكيّف مع المقاس المختار**: الورق والمحتوى والباركود
+  والاسم والسعر و«حفظ PDF» بلا طابعات — كله بمقاس الملصق الذي اخترته.
+- ✅ **لا شيء آخر يتغير**: وضع شبكة A4 كما هو، والتحديث فوق أي إصدار
+  مباشرة بلا فقدان بيانات.
 
 **ببساطة:** حين تُتمّون بيعاً آجلاً لعميل معين، نافذة النجاح لم تعد
 تكتفي بإعلان الفاتورة — صارت تُظهر معها مباشرة **إجمالي دين العميل**
@@ -48,7 +60,7 @@ curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-pos-pc-platf
 https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/download/SPOS-Solah-PC-Setup.exe
 ```
 
-## تنزيل مباشر للحزم (v1.9.36)
+## تنزيل مباشر للحزم (v1.9.40)
 
 > **قاعدة النشر الدائمة (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة
 > واحدة — لا نسخ ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
@@ -56,12 +68,12 @@ https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/downlo
 
 | الجهاز | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.36.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Windows-Setup-x64-v1.9.36.exe) |
-| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.36.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Windows-x64-v1.9.36.zip) |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.36.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Linux-x64-v1.9.36.deb) |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.36.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Linux-x64-v1.9.36.AppImage) |
-| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.36.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SPOS-Solah-PC-Linux-x64-v1.9.36.zip) |
-| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.36/SHA256SUMS.txt) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.40.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Windows-Setup-x64-v1.9.40.exe) |
+| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.40.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Windows-x64-v1.9.40.zip) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.40.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Linux-x64-v1.9.40.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.40.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Linux-x64-v1.9.40.AppImage) |
+| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.40.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Linux-x64-v1.9.40.zip) |
+| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان/منت/زورين)
 نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
