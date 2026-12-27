@@ -1,49 +1,48 @@
 {
-  "latest_version": "1.9.40",
+  "latest_version": "1.9.42",
   "min_supported_version": "1.0.0",
-  "changelog": "## ما الجديد لكم ببساطة\n\nملصقات الباركود صارت بمقاسين: 50×30مم المعروف، و38×25مم — المقاس الأكثر تداولاً في السوق الليبي للتسعير السريع. اختر المقاس من نافذة طباعة الباركود وسيُحفظ اختيارك تلقائياً على جهازك، وكل شيء (الورق والمحتوى والباركود والسعر) يتكيّف مع المقاس المختار. لا شيء آخر يتغير — التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.",
+  "changelog": "v1.9.42 — ملصق الباركود الصغير 38×25مم يطبع في حدوده بالضبط.\n\nجذر المشكلة عند الزبون (طابعة Xprinter 235B): صندوق سطر خط الملصقات الضخم كان يكدّس الأسطر فوق ما يحتمل الملصق الصغير فيفيض الباركود والنصوص خارج حدوده — الآن كل سطر بمقاسه الصحيح وكل عنصر في مكانه بالضبط كما على الملصق الكبير 50×30مم الذي لم يُمس (ممتاز ودقيق كما شهد الزبون). ومعه نافذة المنتج في الشاشات الضيقة: الباركود سطر كامل تحت الفئة وزر الإضافة يبقى داخل النافذة. التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.",
   "launcher": {
     "version": "1.6.4",
-    "changelog": "## ما الجديد لكم ببساطة\n\nملصقات الباركود صارت بمقاسين: 50×30مم المعروف، و38×25مم — المقاس الأكثر تداولاً في السوق الليبي للتسعير السريع. اختر المقاس من نافذة طباعة الباركود وسيُحفظ اختيارك تلقائياً على جهازك، وكل شيء (الورق والمحتوى والباركود والسعر) يتكيّف مع المقاس المختار. لا شيء آخر يتغير — التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Setup.exe",
+    "changelog": "v1.9.42 — ملصق الباركود الصغير 38×25مم يطبع في حدوده بالضبط.\n\nجذر المشكلة عند الزبون (طابعة Xprinter 235B): صندوق سطر خط الملصقات الضخم كان يكدّس الأسطر فوق ما يحتمل الملصق الصغير فيفيض الباركود والنصوص خارج حدوده — الآن كل سطر بمقاسه الصحيح وكل عنصر في مكانه بالضبط كما على الملصق الكبير 50×30مم الذي لم يُمس (ممتاز ودقيق كما شهد الزبون). ومعه نافذة المنتج في الشاشات الضيقة: الباركود سطر كامل تحت الفئة وزر الإضافة يبقى داخل النافذة. التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Setup.exe",
     "sha256": "ff20a88d81a68ce443980ce8f297e93ea3627e27109679b1c0db0003d713873c",
     "size_mb": 1.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Windows-x64-v1.9.40.zip",
-    "sha256": "1ac74a46b215c8321d771a4023bbc976afc86427ed1092a2910ff68d1a623c3e",
-    "size_mb": 242.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.40"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Windows-x64-v1.9.42.zip",
+    "sha256": "a6fcb4ad455a42af1a7b691eaf976597c253bc0de8399f61614beb992cc5415c",
+    "size_mb": 241.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Windows-x64-v1.9.40.zip",
-    "sha256": "1ac74a46b215c8321d771a4023bbc976afc86427ed1092a2910ff68d1a623c3e",
-    "size_mb": 242.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.40"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Windows-x64-v1.9.42.zip",
+    "sha256": "a6fcb4ad455a42af1a7b691eaf976597c253bc0de8399f61614beb992cc5415c",
+    "size_mb": 241.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Linux-x64-v1.9.40.zip",
-    "sha256": "06a1a7d9c4dd183254831e74cfe36727ac76270ebcf09630e7e2d9ce2b321ad4",
-    "size_mb": 134.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.40"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.zip",
+    "sha256": "3e32a8cee4aa7c5963965ea92085b5d20bb96348bbee79ee62e55759e5ec7536",
+    "size_mb": 134.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Linux-x64-v1.9.40.AppImage",
-    "sha256": "94d5c658f51b9b9ed658219f23054db78de177508034dbf91d4231cbbbacb09c",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.AppImage",
+    "sha256": "9ad48f6f2f420ad3a5ed23614b11f23f114b5a7841b63036cfc608da3ca4f041",
     "size_mb": 136.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.40"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Linux-x64-v1.9.40.deb",
-    "sha256": "aea8f579085d5210a1828a766ef1b286373fe9fbd24b21a09d69817ea91c3b7f",
-    "size_mb": 106.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.40"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.deb",
+    "sha256": "e4691ad5bceb420917e3154a10c1df7fed7322599aaba1d04228336bef043575",
+    "size_mb": 106.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
   },
   "installer": {
     "version": "1.6.4",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.40/SPOS-Solah-PC-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Setup.exe",
     "sha256": "ff20a88d81a68ce443980ce8f297e93ea3627e27109679b1c0db0003d713873c",
     "size_mb": 1.5
-  },
-  "dependencies": {}
+  }
 }
