@@ -1,26 +1,26 @@
 # SPOS PC Downloads
 حزم تحديث منظومة صولة للكمبيوتر — SPOS Solah PC application packages.
 
-## ما الجديد في آخر إصدار (v1.9.42) — ملصق 38×25مم يطبع في حدوده بالضبط
+## ما الجديد في آخر إصدار (v1.9.43) — زرا تكبير وتصغير حجم الطباعة في نافذة الباركود نفسها
 
-**ببساطة:** ملصق الباركود الصغير **38×25مم** كان يطبع أكبر من الملصق
-الذي يشتريه الزبون فيخرج الباركود والنصوص من حدوده — **الآن كل عنصر
-يطبع في مكانه بالضبط** كما على الملصق الكبير 50×30مم (الذي بقي ممتازاً
-كما هو بلا مساس):
+**ببساطة:** بعد إصلاح مقاسات الملصق الصغير ما زالت الطباعة تظهر كبيرة
+عند بعض العملاء (بحسب تعريف طابعتهم) — **الآن لكل زبون زران − / + في
+نافذة طباعة الباركود نفسها يقبضان على كامل المحتوى معاً** (الخطوط
+والشريط والسعر) فيصغّره أو يكبّره حتى يستقر كل شيء داخل ملصقه الفعلي،
+والقيمة تُحفظ تلقائياً لجهازه فلا يعيد الضبط أبداً:
 
-- 🖨️ **جذر المشكلة شُحّن**: خط الملصقات كان يضيف مسافة عمودية ضخمة فوق
-  وتحت كل سطر فيتراكم المحتوى فوق ما يحتمل الملصق الصغير ويفيض من
-  حدوده — الآن كل سطر بمقاسه الصحيح الحقيقي.
-- 🏷️ **كل مقاس بمقاس الملصق**: اسم النشاط والرقم واسم المنتج والسعر —
-  كلها الآن بنسبة الملصق الصغير (كما يتوزع الكبير على مساحته) بدل
-  مقاسات الملصق الكبير نفسها.
-- 📱 **ومعها نافذة المنتج في الشاشات الضيقة** (من موجة المصدر
-  v1.9.41): الفئة سطر كامل أولاً ثم الباركود سطر كامل تحت الفئة بعرض
-  النافذة — والزر (+) لإضافة فئة يبقى داخل النافذة دائماً فلا تمرير
-  أفقي.
-- 💡 **نصيحة الطباعة الدقيقة**: لطباعة 1:1 تماماً كما الكبير، اجعل مقاس
-  الورق في إعدادات تعريف طابعتك (Printing Preferences) مطابقاً للمقاس
-  المختار — 50×30مم للكبير و38×25مم للصغير.
+- 🔍 **زرا − و+ بخطوة 5%** في نطاق 60–140% مع عرض النسبة (مثل 85%)
+  وزر «إرجاع» إلى 100% — تصغير كامل المحتويات بمعامل واحد فلا يتشوه
+  التناسب بين الباركود والنصوص أبداً.
+- 💾 **الحفظ تلقائي فور الضغط** لكل جهاز — كل طبعة تالية تخرج بنفس
+  النسبة بلا إعادة ضبط.
+- 👁️ **المعاينة أمام عينك**: معاينة الملصق في النافذة تتقلص وتتضخم بنفس
+  المعامل لحظة الضغط — ترى النتيجة قبل أن تطبع.
+- 🖨️ **يعمل في الوضعين**: طابعة الملصقات (50×30 و38×25مم) وشبكة A4
+  معاً — و100% تعني الطباعة كما كانت في v1.9.42 بالضبط.
+- 💡 **نصيحة الطباعة الدقيقة**: لطباعة 1:1 تماماً، اجعل مقاس الورق في
+  إعدادات تعريف طابعتك (Printing Preferences) مطابقاً للمقاس المختار —
+  ثم زرا التكبير/التصغير تحت يدك لأي فرق بسيط.
 - ✅ التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.
 
 الموجة الكاملة منشورة: المُطلِق الخفيف والمثبّت أدناه دائماً على أحدث
@@ -85,7 +85,7 @@ curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-pos-pc-platf
 https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/download/SPOS-Solah-PC-Setup.exe
 ```
 
-## تنزيل مباشر للحزم (v1.9.42)
+## تنزيل مباشر للحزم (v1.9.43)
 
 > **قاعدة النشر الدائمة (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة
 > واحدة — لا نسخ ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
@@ -93,12 +93,12 @@ https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/downlo
 
 | الجهاز | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.42.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Windows-Setup-x64-v1.9.42.exe) |
-| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.42.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Windows-x64-v1.9.42.zip) |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.42.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.deb) |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.42.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.AppImage) |
-| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.42.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.zip) |
-| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SHA256SUMS.txt) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.43.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Windows-Setup-x64-v1.9.43.exe) |
+| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.43.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Windows-x64-v1.9.43.zip) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.43.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.43.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.AppImage) |
+| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.43.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.zip) |
+| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان/منت/زورين)
 نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
