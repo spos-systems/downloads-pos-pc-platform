@@ -1,47 +1,47 @@
 {
-  "latest_version": "1.9.42",
+  "latest_version": "1.9.43",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.42 — ملصق الباركود الصغير 38×25مم يطبع في حدوده بالضبط.\n\nجذر المشكلة عند الزبون (طابعة Xprinter 235B): صندوق سطر خط الملصقات الضخم كان يكدّس الأسطر فوق ما يحتمل الملصق الصغير فيفيض الباركود والنصوص خارج حدوده — الآن كل سطر بمقاسه الصحيح وكل عنصر في مكانه بالضبط كما على الملصق الكبير 50×30مم الذي لم يُمس (ممتاز ودقيق كما شهد الزبون). ومعه نافذة المنتج في الشاشات الضيقة: الباركود سطر كامل تحت الفئة وزر الإضافة يبقى داخل النافذة. التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.",
+  "changelog": "v1.9.43 — زرا تكبير وتصغير حجم الطباعة في نافذة الباركود نفسها.\n\nبلاغ المالك: «للاسف لازالت تظهر كبيره عند الزبون. الفكره من الزرين هو تصغير كامل المحتويات او تكبيره حسب تفضيل الزبون وطبعا هذا يحفظ بشكل تلقائي» — زرا − و+ تحت «حجم الطباعة (كامل المحتوى)» يقبضان على كل عناصر الملصق معاً (الخطوط والشريط والسعر) بمعامل واحد 60–140% بخطوة 5%، والقيمة تُحفظ تلقائياً لجهاز الزبون فور الضغط فلا يعيد الضبط أبداً، والمعاينة في النافذة تتقلص وتتضخم بنفس المعامل قبل الطباعة، ويعمل في الوضعين (طابعة الملصقات وشبكة A4) و100% تعني كما كان في v1.9.42 بالضبط. التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.",
   "launcher": {
     "version": "1.6.4",
-    "changelog": "v1.9.42 — ملصق الباركود الصغير 38×25مم يطبع في حدوده بالضبط.\n\nجذر المشكلة عند الزبون (طابعة Xprinter 235B): صندوق سطر خط الملصقات الضخم كان يكدّس الأسطر فوق ما يحتمل الملصق الصغير فيفيض الباركود والنصوص خارج حدوده — الآن كل سطر بمقاسه الصحيح وكل عنصر في مكانه بالضبط كما على الملصق الكبير 50×30مم الذي لم يُمس (ممتاز ودقيق كما شهد الزبون). ومعه نافذة المنتج في الشاشات الضيقة: الباركود سطر كامل تحت الفئة وزر الإضافة يبقى داخل النافذة. التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Setup.exe",
+    "changelog": "v1.9.43 — زرا تكبير وتصغير حجم الطباعة في نافذة الباركود نفسها.\n\nبلاغ المالك: «للاسف لازالت تظهر كبيره عند الزبون. الفكره من الزرين هو تصغير كامل المحتويات او تكبيره حسب تفضيل الزبون وطبعا هذا يحفظ بشكل تلقائي» — زرا − و+ تحت «حجم الطباعة (كامل المحتوى)» يقبضان على كل عناصر الملصق معاً (الخطوط والشريط والسعر) بمعامل واحد 60–140% بخطوة 5%، والقيمة تُحفظ تلقائياً لجهاز الزبون فور الضغط فلا يعيد الضبط أبداً، والمعاينة في النافذة تتقلص وتتضخم بنفس المعامل قبل الطباعة، ويعمل في الوضعين (طابعة الملصقات وشبكة A4) و100% تعني كما كان في v1.9.42 بالضبط. التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Setup.exe",
     "sha256": "ff20a88d81a68ce443980ce8f297e93ea3627e27109679b1c0db0003d713873c",
     "size_mb": 1.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Windows-x64-v1.9.42.zip",
-    "sha256": "a6fcb4ad455a42af1a7b691eaf976597c253bc0de8399f61614beb992cc5415c",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Windows-x64-v1.9.43.zip",
+    "sha256": "91c78f07c115662867af57f0038eac7803baa9c2301c6af3a2c99b6eb6861f9d",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.43"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Windows-x64-v1.9.42.zip",
-    "sha256": "a6fcb4ad455a42af1a7b691eaf976597c253bc0de8399f61614beb992cc5415c",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Windows-x64-v1.9.43.zip",
+    "sha256": "91c78f07c115662867af57f0038eac7803baa9c2301c6af3a2c99b6eb6861f9d",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.43"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.zip",
-    "sha256": "3e32a8cee4aa7c5963965ea92085b5d20bb96348bbee79ee62e55759e5ec7536",
-    "size_mb": 134.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.zip",
+    "sha256": "b72a3ed022bacb09eeb243bfdd32651f87833528b784f47c5e5dcb35609def3c",
+    "size_mb": 134.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.43"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.AppImage",
-    "sha256": "9ad48f6f2f420ad3a5ed23614b11f23f114b5a7841b63036cfc608da3ca4f041",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.AppImage",
+    "sha256": "d0690ccaec8b0ebaed3c958046a447ab9612dd6f1fdcb8fd72352cfa133b38b2",
     "size_mb": 136.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.43"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Linux-x64-v1.9.42.deb",
-    "sha256": "e4691ad5bceb420917e3154a10c1df7fed7322599aaba1d04228336bef043575",
-    "size_mb": 106.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.42"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.deb",
+    "sha256": "53875311aeaf69787937ff19c55ae61ad923ec2cb3d49e13d38ce2ced0f58278",
+    "size_mb": 107.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.43"
   },
   "installer": {
     "version": "1.6.4",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.42/SPOS-Solah-PC-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Setup.exe",
     "sha256": "ff20a88d81a68ce443980ce8f297e93ea3627e27109679b1c0db0003d713873c",
     "size_mb": 1.5
   }
