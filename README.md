@@ -1,7 +1,39 @@
 # SPOS PC Downloads
 حزم تحديث منظومة صولة للكمبيوتر — SPOS Solah PC application packages.
 
-## ما الجديد في آخر إصدار (v1.9.43) — زرا تكبير وتصغير حجم الطباعة في نافذة الباركود نفسها
+## ما الجديد في آخر إصدار (v1.9.44) — مرتجعات بطريقة دفع واضحة + جودة طباعة الباركود + الأرشفة والتفريغ
+
+**ببساطة:** ثلاث أمور طلبتموها صارت واقعاً — **طريقة رد قيمة المرتجع**
+صار اختياراً صريحاً في نافذتي إرجاع البيع والشراء (نقدي/بطاقة/حوالة/آجل)
+مفترضه تلقائياً طريقة دفع الفاتورة الأصلية وقابلاً للتغيير، **وجودة طباعة
+الباركود عند التكبير/التصغير** عادت حادة كما عند 100% في أي نسبة، و**الأرشفة
+والتفريغ** ميزة كاملة جديدة في الإعدادات:
+
+- 💳 **طريقة رد قيمة المرتجع — بطلبكم حرفياً**: نقدي يخرج من درج وردية
+  الصندوق، وبطاقة/حوالة رد إلكتروني لا يمس الدرج، وآجل يُخصم من رصيد
+  العميل أو المورد مباشرة — والطريقة تُخزن في سجل المرتجع نفسه.
+- 🔍 **جودة طباعة الباركود عند التكبير/التصغير**: كان التكبير يمدّد الملصق
+  كصورة فيسقط وضوح الخطوط والشريط معاً — الآن كل مقاس يُرسم من جذره على
+  حجمه النهائي فالباركود يبقى حاداً في أي نسبة من 60% إلى 140%.
+- 🗄️ **الأرشفة والتفريغ (تبويب «الأرشفة» في الإعدادات)**:
+  - أرشيف عند **لحظة قطع بدقة الثانية** تحددونها بأنفسكم — نسخة كاملة
+    (المعاملات بأسطرها + لقطة الأصناف بكمياتها والعملاء والموردين وديونهم)
+    تُحفظ داخل قاعدتكم وتنتقل مع كل نسخة احتياطية.
+  - **رؤية مؤقتة**: افتحوا أي أرشيف للقراءة فقط وقتما تشاءون.
+  - **دمج كامل**: أعيدوا معاملات أي أرشيف إلى قاعدتكم وقتما تشاءون.
+  - **تفريغ المبيعات والفواتير**: بعد حفظ الأرشيف تُفرَّغ المعاملات حتى
+    لحظة القطع — الأصناف بكمياتها والعملاء والموردون والديون وكل البيانات
+    الثابتة تبقى في مكانها.
+  - **أرضية أرقام الفواتير**: لا يُعاد استخدام رقم فاتورة مؤرشف أبداً.
+- 🐛 **إصلاح إنشاء المرتجعات في الوضع الشبكي**: خطأ «رد غير متوقع من
+  الجهاز الرئيسي (HTTP 500)» عند إنشاء مرتجع شراء أو بيع من جهاز فرعي —
+  عولج من جذره.
+- ✅ التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.
+
+الموجة الكاملة منشورة: المُطلِق الخفيف والمثبّت أدناه دائماً على أحدث
+إصدار تلقائياً فلا تحتاجون فعل شيء.
+
+## ما الجديد في (v1.9.43) — زرا تكبير وتصغير حجم الطباعة في نافذة الباركود نفسها
 
 **ببساطة:** بعد إصلاح مقاسات الملصق الصغير ما زالت الطباعة تظهر كبيرة
 عند بعض العملاء (بحسب تعريف طابعتهم) — **الآن لكل زبون زران − / + في
@@ -85,7 +117,7 @@ curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-pos-pc-platf
 https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/download/SPOS-Solah-PC-Setup.exe
 ```
 
-## تنزيل مباشر للحزم (v1.9.43)
+## تنزيل مباشر للحزم (v1.9.44)
 
 > **قاعدة النشر الدائمة (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة
 > واحدة — لا نسخ ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
@@ -93,12 +125,12 @@ https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/downlo
 
 | الجهاز | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.43.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Windows-Setup-x64-v1.9.43.exe) |
-| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.43.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Windows-x64-v1.9.43.zip) |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.43.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.deb) |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.43.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.AppImage) |
-| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.43.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SPOS-Solah-PC-Linux-x64-v1.9.43.zip) |
-| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.43/SHA256SUMS.txt) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.44.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Windows-Setup-x64-v1.9.44.exe) |
+| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.44.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Windows-x64-v1.9.44.zip) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.44.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Linux-x64-v1.9.44.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.44.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Linux-x64-v1.9.44.AppImage) |
+| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.44.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Linux-x64-v1.9.44.zip) |
+| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان/منت/زورين)
 نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
