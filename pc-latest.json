@@ -1,47 +1,47 @@
 {
-  "latest_version": "1.9.45",
+  "latest_version": "1.9.46",
   "min_supported_version": "1.0.0",
-  "changelog": "v1.9.45 — الأرشفة تعمل الآن بثبات كامل.\n\nكانت نافذة الأرشفة تتعثر عند إنشاء الأرشيف في بعض الأنظمة — الآن الإنشاء يعمل من أول مرة وبثبات، في النسخة المحلية والشبكية معاً، ومع خيار «أرشفة + تفريغ» أيضاً. وعند تفريغ المبيعات والفواتير القديمة بعد الأرشفة تُمسح كل السجلات المرتبطة بها تلقائياً فلا بقايا معلقة في أي مكان. وإعادة فتح أرشيف قديم ودمجه في قاعدتك صارت تحافظ على ترقيم فواتيرك الجديدة بلا أي تداخل. والتحديث يتم مباشرة فوق أي إصدار سابق دون أي فقدان للبيانات.",
+  "changelog": "v1.9.46 — دمج الأرشيف يعمل + شريط تقدم حي للأرشفة والدمج.\n\nكان دمج أرشيف قديم في قاعدتك يتعثر عند بعض العملاء في النسخة الشبكية — الآن الدمج يعيد فواتيرك وأسطرها كاملة بمعرفاتها الأصلية وما هو قائم لا يُداس. وعند إنشاء الأرشيف أو دمجه تظهر نافذة تقدم تبيّن مرحلة العمل ونسبتها لحظة بلحظة حتى تكتمل — في نسخة الكمبيوتر ونسخة الهاتف معاً. ولو كان في أرشيفك سطر يشير لشراء حُذف بعده، يعود السطر ببياناته كاملة بدل أن يتوقف الدمج. والتحديث يتم مباشرة فوق أي إصدار سابق دون أي فقدان للبيانات.",
   "launcher": {
     "version": "1.6.4",
-    "changelog": "v1.9.45 — الأرشفة تعمل الآن بثبات كامل.\n\nكانت نافذة الأرشفة تتعثر عند إنشاء الأرشيف في بعض الأنظمة — الآن الإنشاء يعمل من أول مرة وبثبات، في النسخة المحلية والشبكية معاً، ومع خيار «أرشفة + تفريغ» أيضاً. وعند تفريغ المبيعات والفواتير القديمة بعد الأرشفة تُمسح كل السجلات المرتبطة بها تلقائياً فلا بقايا معلقة في أي مكان. وإعادة فتح أرشيف قديم ودمجه في قاعدتك صارت تحافظ على ترقيم فواتيرك الجديدة بلا أي تداخل. والتحديث يتم مباشرة فوق أي إصدار سابق دون أي فقدان للبيانات.",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.45/SPOS-Solah-PC-Setup.exe",
+    "changelog": "v1.9.46 — دمج الأرشيف يعمل + شريط تقدم حي للأرشفة والدمج.\n\nكان دمج أرشيف قديم في قاعدتك يتعثر عند بعض العملاء في النسخة الشبكية — الآن الدمج يعيد فواتيرك وأسطرها كاملة بمعرفاتها الأصلية وما هو قائم لا يُداس. وعند إنشاء الأرشيف أو دمجه تظهر نافذة تقدم تبيّن مرحلة العمل ونسبتها لحظة بلحظة حتى تكتمل — في نسخة الكمبيوتر ونسخة الهاتف معاً. ولو كان في أرشيفك سطر يشير لشراء حُذف بعده، يعود السطر ببياناته كاملة بدل أن يتوقف الدمج. والتحديث يتم مباشرة فوق أي إصدار سابق دون أي فقدان للبيانات.",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Setup.exe",
     "sha256": "ff20a88d81a68ce443980ce8f297e93ea3627e27109679b1c0db0003d713873c",
     "size_mb": 1.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.45/SPOS-Solah-PC-Windows-x64-v1.9.45.zip",
-    "sha256": "fbb1c9d69d79c3fdd4e1d83fc6d3ae4f6592181c082a3f59418b8794b50a0aaa",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Windows-x64-v1.9.46.zip",
+    "sha256": "00ad1740befa2b9a7f7ebd20a683e6499b088062eeb9b8938a0959fb0fe76ce0",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.45"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.46"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.45/SPOS-Solah-PC-Windows-x64-v1.9.45.zip",
-    "sha256": "fbb1c9d69d79c3fdd4e1d83fc6d3ae4f6592181c082a3f59418b8794b50a0aaa",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Windows-x64-v1.9.46.zip",
+    "sha256": "00ad1740befa2b9a7f7ebd20a683e6499b088062eeb9b8938a0959fb0fe76ce0",
     "size_mb": 241.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.45"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.46"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.45/SPOS-Solah-PC-Linux-x64-v1.9.45.zip",
-    "sha256": "a38ef95b72d2a9a92cd6ae83732beb46e185ae5152281199f628cd66a5bc7c99",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Linux-x64-v1.9.46.zip",
+    "sha256": "e17526ca2204ba6f95a1d41f399d428f4a018ccfd185a298bb721b45bb26a95a",
     "size_mb": 134.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.45"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.46"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.45/SPOS-Solah-PC-Linux-x64-v1.9.45.AppImage",
-    "sha256": "2a725793fac47c49b9578af110fd04a046611dca335167876fd057e5be1ce3d9",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Linux-x64-v1.9.46.AppImage",
+    "sha256": "b2a4ab2d64c4b7db544946dea33b18c454e418c531f9130b3a6b6ffc8f6d3806",
     "size_mb": 136.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.45"
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.46"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.45/SPOS-Solah-PC-Linux-x64-v1.9.45.deb",
-    "sha256": "1cc5e37eece8441acbe07e23f5337ddea52366fa5e20d3f0295f32a4118d7135",
-    "size_mb": 106.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.45"
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Linux-x64-v1.9.46.deb",
+    "sha256": "0e2dee634ae7450c3aabba1671b4c759af3eb4292cb204d7d3c5dbcffed4c322",
+    "size_mb": 107.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/tag/v1.9.46"
   },
   "installer": {
     "version": "1.6.4",
-    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.45/SPOS-Solah-PC-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Setup.exe",
     "sha256": "ff20a88d81a68ce443980ce8f297e93ea3627e27109679b1c0db0003d713873c",
     "size_mb": 1.5
   }

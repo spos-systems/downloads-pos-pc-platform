@@ -1,6 +1,30 @@
 # SPOS PC Downloads
 حزم تحديث منظومة صولة للكمبيوتر — SPOS Solah PC application packages.
 
+## ما الجديد في آخر إصدار (v1.9.46) — دمج الأرشيف يعمل + شريط تقدم حي للأرشفة والدمج
+
+**ببساطة:** كان دمج أرشيف قديم في القاعدة يتعثر عند بعض العملاء في
+النسخة الشبكية (تظهر رسالة خطأ عند الضغط على زر الدمج) — **الآن الدمج
+يعمل من أول مرة**، ومع كل عملية أرشفة أو دمج **شريط تقدم يبين مرحلة
+العمل ونسبتها لحظة بلحظة حتى تكتمل**:
+
+- 🔄 **الدمج يعمل من أول مرة**: يعيد الدمج فواتيركم وأسطرها كاملة
+  بمعرفاتها الأصلية — وما هو قائم في قاعدتكم لا يُداس، وترقيم
+  فواتيركم الجديدة يواصل من حيث توقف بلا أي تداخل.
+- 📊 **شريط تقدم حي**: نافذة تقدم تظهر عند إنشاء الأرشيف (مع التفريغ
+  أو بدونه) وعند الدمج — تبيّن مرحلة العمل ونسبتها حتى تكتمل فلا
+  يُغلق التطبيق وسط العملية ولا يُظن معلقاً مهما كبرت القاعدة، في
+  نسخة الكمبيوتر ونسخة الهاتف معاً.
+- 🧷 **لا يتوقف بسبب رابط قديم**: لو كان في أرشيفكم سطر يشير لشراء
+  حُذف من قاعدتكم بعد الأرشفة، يعود السطر بكل بياناته بلا ذلك الرابط
+  المفقود — بدل أن يتوقف الدمج كله.
+- ⚡ **أسرع في الشبكة**: دمج الأرشيف على الجهاز الرئيسي صار أسرع
+  بمرات — دفعة كاملة تُعاد في الطلب الواحد بدل صف صف.
+- ✅ التحديث فوق أي إصدار مباشرة بلا فقدان بيانات.
+
+الموجة الكاملة منشورة: المُطلِق الخفيف والمثبّت أدناه دائماً على أحدث
+إصدار تلقائياً فلا تحتاجون فعل شيء.
+
 ## ما الجديد في آخر إصدار (v1.9.45) — الأرشفة تعمل الآن بثبات كامل
 
 **ببساطة:** بعض العملاء لم تستطع إنشاء الأرشيف (تظهر رسالة خطأ عند
@@ -135,7 +159,7 @@ curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-pos-pc-platf
 https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/download/SPOS-Solah-PC-Setup.exe
 ```
 
-## تنزيل مباشر للحزم (v1.9.44)
+## تنزيل مباشر للحزم (v1.9.46)
 
 > **قاعدة النشر الدائمة (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة
 > واحدة — لا نسخ ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
@@ -143,12 +167,12 @@ https://github.com/spos-systems/downloads-pos-pc-platform/releases/latest/downlo
 
 | الجهاز | الملف |
 | --- | --- |
-| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.44.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Windows-Setup-x64-v1.9.44.exe) |
-| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.44.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Windows-x64-v1.9.44.zip) |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.44.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Linux-x64-v1.9.44.deb) |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.44.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Linux-x64-v1.9.44.AppImage) |
-| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.44.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SPOS-Solah-PC-Linux-x64-v1.9.44.zip) |
-| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.44/SHA256SUMS.txt) |
+| ويندوز — مثبّت كامل | [SPOS-Solah-PC-Windows-Setup-x64-v1.9.46.exe](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Windows-Setup-x64-v1.9.46.exe) |
+| ويندوز — حزمة كاملة | [SPOS-Solah-PC-Windows-x64-v1.9.46.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Windows-x64-v1.9.46.zip) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان/منت/زورين) | [SPOS-Solah-PC-Linux-x64-v1.9.46.deb](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Linux-x64-v1.9.46.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [SPOS-Solah-PC-Linux-x64-v1.9.46.AppImage](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Linux-x64-v1.9.46.AppImage) |
+| لينكس — حزمة كاملة (zip) | [SPOS-Solah-PC-Linux-x64-v1.9.46.zip](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SPOS-Solah-PC-Linux-x64-v1.9.46.zip) |
+| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-pos-pc-platform/releases/download/v1.9.46/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان/منت/زورين)
 نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
